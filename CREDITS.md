@@ -6,28 +6,28 @@ themes are not verified. Copyright for each theme remains with its
 author; if you are an author and want a theme removed or credited
 differently, please open an issue.
 
-The collection currently contains 96 themes.
+The collection currently contains 88 themes.
 
 ## By author
 
-- Allan Nyholm Nielsen: 24
+- Allan Nyholm Nielsen: 23
 - Abdulkaiz Khatri: 15
 - yeyushengfan258: 13
 - allannyholm: 9
-- playagain96: 6
-- oba: 4
+- playagain96: 4
 - Allan Nyholm Nielsen & Chris McElligott: 3
 - Apple Inc - Gino Xiscatti: 3
 - stacksensei: 3
-- a0x & Allan Nyholm Nielsen: 2
-- Bog: 2
 - GNOME Team: 2
-- Max Rudberg: 2
+- oba: 2
 - vinceliuice: 2
+- a0x & Allan Nyholm Nielsen: 1
+- Bog: 1
 - Damon Golding: 1
 - dqixol: 1
 - dr0v: 1
 - LinkinGeek--THX--krourke: 1
+- Max Rudberg: 1
 - ryez: 1
 - xuanyuwanqiu: 1
 
@@ -35,7 +35,6 @@ The collection currently contains 96 themes.
 
 | File | Identifier | Author |
 | --- | --- | --- |
-| a0x.cape | a0x | a0x & Allan Nyholm Nielsen |
 | A0xCursors.cape | A0xCursors | a0x & Allan Nyholm Nielsen |
 | BibataModernAmber.cape | BibataModernAmber | Abdulkaiz Khatri |
 | BibataModernAmberRight.cape | BibataModernAmberRight | Abdulkaiz Khatri |
@@ -56,7 +55,6 @@ The collection currently contains 96 themes.
 | BigHero6.cape | BigHero6 | Allan Nyholm Nielsen |
 | Blau.cape | Blau | Allan Nyholm Nielsen |
 | Blau2.cape | Blau2 | Allan Nyholm Nielsen |
-| com.allan.futuretech.6AC37631-8261-475B-8370-B9A79A12F37F.cape | com.allan.futuretech.6AC37631-8261-475B-8370-B9A79A12F37F | Allan Nyholm Nielsen |
 | FutureTech.cape | FutureTech | Allan Nyholm Nielsen |
 | Grove.cape | Grove | Allan Nyholm Nielsen |
 | Haand.cape | Haand | Allan Nyholm Nielsen |
@@ -92,25 +90,19 @@ The collection currently contains 96 themes.
 | local.AppleIncGinoXiscatti.MacOS26.cape | local.AppleIncGinoXiscatti.MacOS26 | Apple Inc - Gino Xiscatti |
 | local.AppleIncGinoXiscatti.MacOS27.cape | local.AppleIncGinoXiscatti.MacOS27 | Apple Inc - Gino Xiscatti |
 | CaptaineCursorsWhite.cape | CaptaineCursorsWhite | Bog |
-| local.dog.Unnamed.732934021.029322.cape | local.dog.Unnamed.732934021.029322 | Bog |
 | Sunity.cape | Sunity | Damon Golding |
 | SomeCursor.cape | SomeCursor | dqixol |
 | Mr.Kitty.cape | Mr.Kitty | dr0v |
 | Adwaita.cape | Adwaita | GNOME Team |
 | AdwaitaRed.cape | AdwaitaRed | GNOME Team |
 | CapitaineCursors.cape | CapitaineCursors | LinkinGeek--THX--krourke |
-| com.maxrudberg.svanslosbluehazard.cape | com.maxrudberg.svanslosbluehazard | Max Rudberg |
 | SvanslosBlue.cape | SvanslosBlue | Max Rudberg |
-| AWhiteGloveCursor.cape | AWhiteGloveCursor | oba |
-| AYellowGloveCursor.cape | AYellowGloveCursor | oba |
 | obas_white_glove_pointer.cape | obas_white_glove_pointer | oba |
 | obas_yellow_glove_pointer.cape | obas_yellow_glove_pointer | oba |
 | crystal.pointer.black.cape | crystal.pointer.black | playagain96 |
 | crystal.pointer.white.cape | crystal.pointer.white | playagain96 |
 | vision.cursor.black.cape | vision.cursor.black | playagain96 |
 | vision.cursor.white.cape | vision.cursor.white | playagain96 |
-| VisionCursorBlack.cape | VisionCursorBlack | playagain96 |
-| VisionCursorWhite.cape | VisionCursorWhite | playagain96 |
 | Obsidian.cape | Obsidian | ryez |
 | Anya.cape | Anya | stacksensei |
 | KalTsit.cape | KalTsit | stacksensei |
