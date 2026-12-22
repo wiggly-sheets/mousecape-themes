@@ -6,7 +6,7 @@ themes are not verified. Copyright for each theme remains with its
 author; if you are an author and want a theme removed or credited
 differently, please open an issue.
 
-The collection currently contains 88 themes.
+The collection currently contains 91 themes.
 
 ## By author
 
@@ -20,8 +20,10 @@ The collection currently contains 88 themes.
 - stacksensei: 3
 - GNOME Team: 2
 - oba: 2
+- Padotagi: 2
 - vinceliuice: 2
 - a0x & Allan Nyholm Nielsen: 1
+- ArakiCC: 1
 - Bog: 1
 - Damon Golding: 1
 - dqixol: 1
@@ -89,6 +91,7 @@ The collection currently contains 88 themes.
 | local.AppleIncGinoXiscatti.MacOS15.cape | local.AppleIncGinoXiscatti.MacOS15 | Apple Inc - Gino Xiscatti |
 | local.AppleIncGinoXiscatti.MacOS26.cape | local.AppleIncGinoXiscatti.MacOS26 | Apple Inc - Gino Xiscatti |
 | local.AppleIncGinoXiscatti.MacOS27.cape | local.AppleIncGinoXiscatti.MacOS27 | Apple Inc - Gino Xiscatti |
+| local.ArakiCC.Kiriko.cape | local.ArakiCC.Kiriko | ArakiCC |
 | CaptaineCursorsWhite.cape | CaptaineCursorsWhite | Bog |
 | Sunity.cape | Sunity | Damon Golding |
 | SomeCursor.cape | SomeCursor | dqixol |
@@ -99,6 +102,8 @@ The collection currently contains 88 themes.
 | SvanslosBlue.cape | SvanslosBlue | Max Rudberg |
 | obas_white_glove_pointer.cape | obas_white_glove_pointer | oba |
 | obas_yellow_glove_pointer.cape | obas_yellow_glove_pointer | oba |
+| local.Padotagi.SideOrder.cape | local.Padotagi.SideOrder | Padotagi |
+| local.Padotagi.Splatoon3.cape | local.Padotagi.Splatoon3 | Padotagi |
 | crystal.pointer.black.cape | crystal.pointer.black | playagain96 |
 | crystal.pointer.white.cape | crystal.pointer.white | playagain96 |
 | vision.cursor.black.cape | vision.cursor.black | playagain96 |
